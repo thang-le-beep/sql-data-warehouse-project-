@@ -36,6 +36,14 @@ Develop SQL-based analytics to deliver detailed insights into:
 * **Bronze Layer:** Stores raw, unprocessed data as-is directly from source systems (`Full Load`).
 * **Silver Layer:** Cleansed, standardized, and integrated data ready for transformation.
 * **Gold Layer:** Business-ready data modeled using Dimensional Modeling (`Star Schema`) to power analytics and reporting tools.
+## Analytics
+SQL scripts are in `scripts/analytics/`: EDA, yearly trends, part-to-whole and customer segmentation.
+
+## Key Insights
+- Bikes generate ~96% of total sales (Accessories 2.4%, Clothing 1.2%).
+
+## Credits
+Guided project based on the SQL course by Data With Baraa.
 
 ---
 
